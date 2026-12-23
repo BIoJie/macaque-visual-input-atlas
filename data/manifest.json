@@ -1,0 +1,1 @@
+{"n":127895,"genes":25048,"region_count":18,"raw_region_count":19,"source":"cca_integrated_res0.8Clusters_rmC35C38.rds","umap":"Original whole-object CCA UMAP","expression":"RNA counts library-normalized to 10,000 per nucleus; mean and detection fraction by region, monkey, hemisphere, Anno."}
